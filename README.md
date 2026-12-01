@@ -14,6 +14,7 @@ baseline of the same thing for your sport.
 | File | What it is |
 |---|---|
 | [BUILD_YOUR_OWN.md](BUILD_YOUR_OWN.md) | The brief. You give this to Claude Code. |
+| [FIELD_NOTES.md](FIELD_NOTES.md) | A tour of the original app's features and the lessons from building it. Read this first if you are deciding whether to try. Claude also reads it as it builds. |
 | README.md | This page. |
 
 There is no code here. The brief is a description, and Claude writes the
@@ -22,21 +23,23 @@ code for you, shaped by your answers to its questions.
 ## How to use it
 
 1. Install Claude Code.
-2. Download `BUILD_YOUR_OWN.md`: open the file above and press the
-   download button, or use **Code > Download ZIP** for everything.
-3. Make an empty folder and put the file in it.
+2. Download both files: use **Code > Download ZIP** at the top of this
+   page, or open each file and press the download button.
+3. Make an empty folder and put `BUILD_YOUR_OWN.md` and `FIELD_NOTES.md`
+   in it.
 4. Open Claude Code in that folder and say:
 
    ```
    Read BUILD_YOUR_OWN.md and start with the questions.
    ```
 
-5. Answer the questions (your sport, how you store cards, how you ship,
-   and so on). Claude then builds the first phase with you.
+5. Answer the questions (your sport, how you store cards, how you take
+   photos, and so on) and have five to ten real cards ready. Claude sets
+   up your computer and builds the first phase with you.
 
 ## What to expect
 
-- **Phase 1 in a day or two.** Photos in, card identified, title written,
+- **Phase 1 in the first sitting or two.** Photos in, card identified, title written,
   storage location assigned, CSV out. This needs only an Anthropic API key.
 - **Pricing and eBay publishing after that**, one phase at a time.
 - **A tool you trust after a couple of months.** The pricing rules only get
